@@ -1,0 +1,16 @@
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\bin\Debug\Sounds\Fire.wav
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\bin\Debug\Sounds\Hit.wav
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\bin\Debug\Sounds\GameOver.wav
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\bin\Debug\spaceshooter.exe.config
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\bin\Debug\spaceshooter.exe
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\bin\Debug\spaceshooter.pdb
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\bin\Debug\EZInput.dll
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\bin\Debug\EZInput.xml
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\obj\Debug\spaceshooter.csproj.AssemblyReference.cache
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\obj\Debug\spaceshooter.Form1.resources
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\obj\Debug\spaceshooter.Properties.Resources.resources
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\obj\Debug\spaceshooter.csproj.GenerateResource.cache
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\obj\Debug\spaceshooter.csproj.CoreCompileInputs.cache
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\obj\Debug\spacesho.EF408484.Up2Date
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\obj\Debug\spaceshooter.exe
+C:\Users\HH Traders\Desktop\Space Shooter\GA-13-Spaceshooter-game\spaceshooter\spaceshooter\obj\Debug\spaceshooter.pdb
